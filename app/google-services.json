@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994485138653",
+    "project_id": "almacenpro-e106f",
+    "storage_bucket": "almacenpro-e106f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994485138653:android:72fe2e6d302cfeaf7f5734",
+        "android_client_info": {
+          "package_name": "com.jairo.almacenpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA80iEXvlMKXO_vtEmOIV5OqgvwehBHg4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
