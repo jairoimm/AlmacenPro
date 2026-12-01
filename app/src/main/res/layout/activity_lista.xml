@@ -29,6 +29,13 @@
             android:text="@string/btn_agregar_producto"
             android:layout_marginTop="16dp"/>
 
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Cerrar sesión" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
