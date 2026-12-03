@@ -17,17 +17,17 @@
             android:id="@+id/txtTituloLista"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="27dp"
             android:text="@string/titulo_inventario"
-            android:textStyle="bold"
             android:textSize="28sp"
-            android:layout_marginTop="27dp"/>
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/btnAgregar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_agregar_producto"
-            android:layout_marginTop="16dp"/>
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_agregar_producto" />
 
         <Button
             android:id="@+id/btnCerrarSesion"
@@ -36,53 +36,11 @@
             android:layout_marginTop="8dp"
             android:text="Cerrar sesión" />
 
-        <TextView
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerProductos"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/producto_arroz_miraflores"
-            android:textStyle="bold"
-            android:paddingTop="24dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/stock_30_unidades" />
-
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="@color/divisor"
-            android:layout_marginTop="8dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/producto_aceite_vegetal"
-            android:textStyle="bold"
-            android:paddingTop="16dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/stock_12_unidades" />
-
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="@color/divisor"
-            android:layout_marginTop="8dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/producto_azucar"
-            android:textStyle="bold"
-            android:paddingTop="16dp"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/stock_20_unidades" />
+            android:layout_marginTop="16dp" />
 
     </LinearLayout>
 

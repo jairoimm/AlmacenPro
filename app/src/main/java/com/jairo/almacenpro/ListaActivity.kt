@@ -4,6 +4,8 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.google.firebase.auth.FirebaseAuth
 
 class ListaActivity : AppCompatActivity() {
@@ -12,10 +14,48 @@ class ListaActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_lista)
 
-        val btnAgregar = findViewById<Button>(R.id.btnAgregar)
+        val btnAgregar =
+            findViewById<Button>(R.id.btnAgregar)
 
         val btnCerrarSesion =
             findViewById<Button>(R.id.btnCerrarSesion)
+
+        val recyclerProductos =
+            findViewById<RecyclerView>(R.id.recyclerProductos)
+
+        val listaProductos = mutableListOf(
+
+            Producto(
+                "Arroz Miraflores",
+                30
+            ),
+
+            Producto(
+                "Aceite Vegetal",
+                12
+            ),
+
+            Producto(
+                "Azúcar Iansa",
+                20
+            ),
+
+            Producto(
+                "Leche Colún",
+                15
+            ),
+
+            Producto(
+                "Fideos Luchetti",
+                40
+            )
+        )
+
+        recyclerProductos.layoutManager =
+            LinearLayoutManager(this)
+
+        recyclerProductos.adapter =
+            ProductoAdapter(listaProductos)
 
         btnAgregar.setOnClickListener {
 
