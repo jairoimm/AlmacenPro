@@ -1,10 +1,10 @@
 package com.jairo.almacenpro
 
 import android.content.Intent
-import android.widget.Button
 import android.os.Bundle
+import android.widget.Button
+import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-
 
 class DetalleActivity : AppCompatActivity() {
 
@@ -13,21 +13,55 @@ class DetalleActivity : AppCompatActivity() {
 
         setContentView(R.layout.activity_detalle)
 
-        val btnEditar = findViewById<Button>(R.id.btnEditar)
-        val btnEliminar = findViewById<Button>(R.id.btnEliminar)
+        val txtNombreProducto =
+            findViewById<TextView>(
+                R.id.txtNombreProducto
+            )
+
+        val txtCantidad =
+            findViewById<TextView>(
+                R.id.txtCantidad
+            )
+
+        val nombreProducto =
+            intent.getStringExtra(
+                "nombre_producto"
+            )
+
+        val stockProducto =
+            intent.getIntExtra(
+                "stock_producto",
+                0
+            )
+
+        txtNombreProducto.text =
+            "Producto: $nombreProducto"
+
+        txtCantidad.text =
+            "Stock: $stockProducto"
+
+        val btnEditar =
+            findViewById<Button>(
+                R.id.btnEditar
+            )
+
+        val btnEliminar =
+            findViewById<Button>(
+                R.id.btnEliminar
+            )
 
         btnEditar.setOnClickListener {
 
             startActivity(
-                Intent(this, IaActivity::class.java)
+                Intent(
+                    this,
+                    IaActivity::class.java
+                )
             )
-
         }
 
         btnEliminar.setOnClickListener {
-
             finish()
-
         }
     }
 }

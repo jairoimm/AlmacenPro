@@ -8,7 +8,8 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class ProductoAdapter(
-    private val listaProductos: MutableList<Producto>
+    private val listaProductos: MutableList<Producto>,
+    private val onItemClick: (Producto) -> Unit
 ) : RecyclerView.Adapter<ProductoAdapter.ProductoViewHolder>() {
 
     class ProductoViewHolder(itemView: View)
@@ -45,6 +46,10 @@ class ProductoAdapter(
     ) {
 
         val producto = listaProductos[position]
+
+        holder.itemView.setOnClickListener {
+            onItemClick(producto)
+        }
 
         holder.txtNombreProducto.text =
             producto.nombre

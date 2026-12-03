@@ -55,7 +55,26 @@ class ListaActivity : AppCompatActivity() {
             LinearLayoutManager(this)
 
         recyclerProductos.adapter =
-            ProductoAdapter(listaProductos)
+            ProductoAdapter(listaProductos) { producto ->
+
+                val intent =
+                    Intent(
+                        this,
+                        DetalleActivity::class.java
+                    )
+
+                intent.putExtra(
+                    "nombre_producto",
+                    producto.nombre
+                )
+
+                intent.putExtra(
+                    "stock_producto",
+                    producto.stock
+                )
+
+                startActivity(intent)
+            }
 
         btnAgregar.setOnClickListener {
 
