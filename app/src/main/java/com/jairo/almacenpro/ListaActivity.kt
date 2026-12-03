@@ -7,6 +7,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.firebase.auth.FirebaseAuth
+import com.google.android.material.floatingactionbutton.FloatingActionButton
 
 class ListaActivity : AppCompatActivity() {
 
@@ -19,6 +20,11 @@ class ListaActivity : AppCompatActivity() {
 
         val btnCerrarSesion =
             findViewById<Button>(R.id.btnCerrarSesion)
+
+        val fabIA =
+            findViewById<FloatingActionButton>(
+                R.id.fabIA
+            )
 
         val recyclerProductos =
             findViewById<RecyclerView>(R.id.recyclerProductos)
@@ -92,6 +98,16 @@ class ListaActivity : AppCompatActivity() {
                 Intent(
                     this,
                     AgregarActivity::class.java
+                )
+            )
+        }
+
+        fabIA.setOnClickListener {
+
+            startActivity(
+                Intent(
+                    this,
+                    IaActivity::class.java
                 )
             )
         }

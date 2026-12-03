@@ -28,6 +28,21 @@
             android:text="@string/consulta_sobre_inventario"
             android:layout_marginTop="20dp"/>
 
+        <TextView
+            android:id="@+id/txtProductoSeleccionado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textStyle="bold"
+            android:text="Producto seleccionado: -" />
+
+        <Spinner
+            android:id="@+id/spinnerProductos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+
         <EditText
             android:id="@+id/edtPreguntaIA"
             android:layout_width="match_parent"

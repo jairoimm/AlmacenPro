@@ -67,12 +67,18 @@ class DetalleActivity : AppCompatActivity() {
 
         btnEditar.setOnClickListener {
 
-            startActivity(
+            val intent =
                 Intent(
                     this,
                     IaActivity::class.java
                 )
+
+            intent.putExtra(
+                "nombre_producto",
+                nombreProducto
             )
+
+            startActivity(intent)
         }
 
         btnEliminar.setOnClickListener {

@@ -35,8 +35,8 @@
     <string name="detalle_categoria_abarrotes">Categoría: Abarrotes</string>
     <string name="detalle_cantidad_30">Cantidad: 30</string>
     <string name="detalle_precio_1500">Precio: $1.500</string>
-    <string name="editar">Editar</string>
-    <string name="eliminar">Eliminar</string>
+    <string name="Consultar_IA">Consultar IA</string>
+    <string name="Volver">Volver</string>
 
     <!-- Asistente IA -->
     <string name="titulo_ia">Asistente IA</string>
