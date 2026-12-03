@@ -18,6 +18,9 @@ class ProductoAdapter(
         val txtNombreProducto: TextView =
             itemView.findViewById(R.id.txtNombreProducto)
 
+        val txtPrecioProducto: TextView =
+            itemView.findViewById(R.id.txtPrecioProducto)
+
         val txtStockProducto: TextView =
             itemView.findViewById(R.id.txtStockProducto)
 
@@ -53,6 +56,9 @@ class ProductoAdapter(
 
         holder.txtNombreProducto.text =
             producto.nombre
+
+        holder.txtPrecioProducto.text =
+            "Precio: $${producto.precio}"
 
         holder.txtStockProducto.text =
             "Stock: ${producto.stock}"

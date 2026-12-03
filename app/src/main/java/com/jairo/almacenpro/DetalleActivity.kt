@@ -23,6 +23,11 @@ class DetalleActivity : AppCompatActivity() {
                 R.id.txtCantidad
             )
 
+        val txtPrecio =
+            findViewById<TextView>(
+                R.id.txtPrecio
+            )
+
         val nombreProducto =
             intent.getStringExtra(
                 "nombre_producto"
@@ -34,11 +39,21 @@ class DetalleActivity : AppCompatActivity() {
                 0
             )
 
+        val precioProducto =
+            intent.getIntExtra(
+                "precio_producto",
+                0
+            )
+
+
         txtNombreProducto.text =
             "Producto: $nombreProducto"
 
         txtCantidad.text =
             "Stock: $stockProducto"
+
+        txtPrecio.text =
+            "Precio: $$precioProducto"
 
         val btnEditar =
             findViewById<Button>(

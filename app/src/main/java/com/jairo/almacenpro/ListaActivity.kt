@@ -27,26 +27,31 @@ class ListaActivity : AppCompatActivity() {
 
             Producto(
                 "Arroz Miraflores",
+                1500,
                 30
             ),
 
             Producto(
                 "Aceite Vegetal",
+                4500,
                 12
             ),
 
             Producto(
                 "Azúcar Iansa",
+                1200,
                 20
             ),
 
             Producto(
                 "Leche Colún",
+                1300,
                 15
             ),
 
             Producto(
                 "Fideos Luchetti",
+                900,
                 40
             )
         )
@@ -71,6 +76,11 @@ class ListaActivity : AppCompatActivity() {
                 intent.putExtra(
                     "stock_producto",
                     producto.stock
+                )
+
+                intent.putExtra(
+                    "precio_producto",
+                    producto.precio
                 )
 
                 startActivity(intent)
