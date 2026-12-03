@@ -1,11 +1,10 @@
 package com.jairo.almacenpro
 
-import android.widget.Button
-import android.widget.Toast
 import android.os.Bundle
+import android.widget.Button
+import android.widget.EditText
+import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-
-
 
 class IaActivity : AppCompatActivity() {
 
@@ -14,16 +13,38 @@ class IaActivity : AppCompatActivity() {
 
         setContentView(R.layout.activity_ia)
 
-        val btnConsultarIA = findViewById<Button>(R.id.btnConsultarIA)
+        val edtPreguntaIA =
+            findViewById<EditText>(
+                R.id.edtPreguntaIA
+            )
+
+        val txtRespuestaIA =
+            findViewById<TextView>(
+                R.id.txtRespuestaIA
+            )
+
+        val btnConsultarIA =
+            findViewById<Button>(
+                R.id.btnConsultarIA
+            )
 
         btnConsultarIA.setOnClickListener {
 
-            Toast.makeText(
-                this,
-                R.string.consulta_procesada,
-                Toast.LENGTH_SHORT
-            ).show()
+            val pregunta =
+                edtPreguntaIA.text.toString().trim()
 
+            if (pregunta.isEmpty()) {
+
+                edtPreguntaIA.error =
+                    "Ingrese una consulta"
+
+                edtPreguntaIA.requestFocus()
+
+                return@setOnClickListener
+            }
+
+            txtRespuestaIA.text =
+                "Se recomienda mantener stock de seguridad y revisar periódicamente los niveles de inventario."
         }
     }
 }
